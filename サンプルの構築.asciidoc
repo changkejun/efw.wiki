@@ -7,9 +7,9 @@
 ２、アプリケーションを取り込みます。efwSample.war<br>
 ３、jdbcリソースを設定します。server.xmlファイルに、以下を参考して、リソースを設定します。<br>
 
-＜Context docBase="efw" path="/efwSample" reloadable="true"＞ <br>
-＜Resource auth="Container" driverClassName="org.postgresql.Driver" <br>
-maxActive="100" maxIdle="20" maxWait="10" name="jdbc/efw" password="postgres" <br>
-type="javax.sql.DataSource" url="jdbc:postgresql://127.0.0.1:5432/efwSample" <br>
-username="postgres"/＞ <br>
-＜/Context＞ <br>
+＜Context docBase="efw" path="/efwSample" reloadable="true"＞
+＜Resource auth="Container" driverClassName="org.postgresql.Driver"
+maxActive="100" maxIdle="20" maxWait="10" name="jdbc/efw" password="postgres"
+type="javax.sql.DataSource" url="jdbc:postgresql://127.0.0.1:5432/efwSample"
+username="postgres"/＞
+＜/Context＞
